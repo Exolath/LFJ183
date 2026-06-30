@@ -1,0 +1,132 @@
+{
+  "categories": [
+    {
+      "id": "engins",
+      "label": "Engins",
+      "items": [
+        {
+          "id": "vssuap168",
+          "label": "VSSUAP 168",
+          "url": "https://docs.google.com/forms/d/1HGY-qzAkBkoOjfqHcL9GkEUb8IX9MKRXQ_3zFouF2AI/viewform"
+        },
+        {
+          "id": "vsav112",
+          "label": "VSAV 112",
+          "url": "https://docs.google.com/forms/d/1lckb5zBGk1Avu5dcjYDnoD4oZHcGifsXYcU8lOFQDec/viewform"
+        },
+        {
+          "id": "vsr",
+          "label": "VSR",
+          "url": "https://docs.google.com/forms/d/1f6n41PeFveTWHjiML709FXYuY5WgAmWPamSIvEIjdm0/viewform"
+        },
+        {
+          "id": "fpt",
+          "label": "FPT",
+          "url": "https://docs.google.com/forms/d/1i1qnegosc61l5Pc5FVtLJjA8LTjEpT-2xpvKaA8pkhg/viewform"
+        },
+        {
+          "id": "ea",
+          "label": "EA",
+          "url": "https://docs.google.com/forms/d/1VzhYFgIF4A7GlGBqQseOI8uR6GiWG30n0MX739WFNC0/viewform"
+        },
+        {
+          "id": "ccf",
+          "label": "CCF",
+          "url": "https://docs.google.com/forms/d/1veR4txBXEflMflaj0Qahww--RanZO7LDE2h4vw8fHpo/viewform"
+        },
+        {
+          "id": "vtu",
+          "label": "VTU",
+          "url": "https://docs.google.com/forms/d/1iWqQys3GbahxC4tsJCGC-1v3PdgOs2afpSLPJCGrYj4/viewform"
+        },
+        {
+          "id": "rmpgp",
+          "label": "RMPGP",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSe0RipH5ZFbqs2yx_XdY-cSbW8Nwxhyw6kD6NpIottWcrNzYw/viewform?usp=pp_url"
+        },
+        {
+          "id": "bls",
+          "label": "BLS",
+          "url": "https://docs.google.com/forms/d/1zC2UYje7QvfZgETQ6eTXhqFBFnEr9kk4BOutO4YN3oU/viewform"
+        },
+        {
+          "id": "vlu",
+          "label": "VLU",
+          "url": "https://docs.google.com/forms/d/1vRdsSzp_wrrdjQ8MSN1KUT-8J9NPPPOTmuodQLzEAsY/viewform"
+        },
+        {
+          "id": "vsu-lzo",
+          "label": "VSU LZO",
+          "url": "https://docs.google.com/forms/d/1IBlc1AVaV8QN0g3hdiOb5bzf5nDhcLbrkFKd9SD3D3s/viewform"
+        },
+        {
+          "id": "engin-pret",
+          "label": "Engin de prêt",
+          "url": "https://docs.google.com/forms/d/1ONpiV4LxbFhILe0b1nw1cVDaApX5Ass0HGgoQ9yzViQ/viewform"
+        },
+        {
+          "id": "vli",
+          "label": "VLI",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeAfaBB9hTVVkpAW1k3kSaoU0O3iNfgQMDF1KcI8_j1zGy6Bw/viewform"
+        }
+      ]
+    },
+    {
+      "id": "lots",
+      "label": "Lots",
+      "items": [
+        {
+          "id": "kbac",
+          "label": "KBAC",
+          "url": "https://docs.google.com/forms/d/1chkaaIvCySlFF8BuikMOQ6nir1TyMRjuj5__2LpCRiY/viewform"
+        },
+        {
+          "id": "ktb",
+          "label": "KTB",
+          "url": "https://docs.google.com/forms/d/1_nPj9GM5rhnsP90PhcObAGbrrKYeCn1HPwjOQiHOLOI/viewform"
+        },
+        {
+          "id": "kmpe",
+          "label": "KMPE",
+          "url": "https://docs.google.com/forms/d/1dsm5dZkTqXekJSCJaXC5UsfxWG6HOBDJtlJg0ZAtW4E/viewform"
+        },
+        {
+          "id": "kpel",
+          "label": "KPEL",
+          "url": "https://docs.google.com/forms/d/14hdVzBqWXie7bWgKQ4wdZqMUdwENcofBYKDjcQkk5wQ/viewform"
+        },
+        {
+          "id": "kass",
+          "label": "KASS",
+          "url": "https://docs.google.com/forms/d/1WktBTSGSQrnexhoJa4Nkcwn9CSpCpIZC1pqyQPldtvY/viewform"
+        },
+        {
+          "id": "kgep",
+          "label": "KGEP",
+          "url": "https://docs.google.com/forms/d/1mm5p2yQh4lxh7EWwnnY-RD1iMSnAhhycWQNiJ64HuY8/viewform"
+        },
+        {
+          "id": "kin",
+          "label": "KIN",
+          "url": "https://docs.google.com/forms/d/1cqHz0kWOf8vbAQ9EzANG9WkqgA28T0yVJtHKNOQJD8c/viewform"
+        }
+      ]
+    },
+    {
+      "id": "specialites",
+      "label": "Spécialités",
+      "items": [
+        {
+          "id": "kcs",
+          "label": "KCS",
+          "url": "https://docs.google.com/forms/d/15fFdM34erZbyHFbWugIfcvy457hhepBseUMGuTZQdFc/viewform"
+        },
+        {
+          "id": "kga",
+          "label": "KGA",
+          "url": "https://docs.google.com/forms/d/1WcvqpHvT8I2FjILf3Ns1B_csc1iM7yyM5Eztmr0xSI8/viewform"
+        }
+      ]
+    }
+  ]
+}

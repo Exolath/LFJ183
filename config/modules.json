@@ -1,0 +1,28 @@
+{
+  "modules": [
+    {
+      "id": "outils",
+      "label": "Outils",
+      "icon": "assets/icon-outils.png",
+      "enabled": false
+    },
+    {
+      "id": "documentation",
+      "label": "Documentation",
+      "icon": "assets/icon-documentation.png",
+      "enabled": false
+    },
+    {
+      "id": "contacts",
+      "label": "Contacts utiles",
+      "icon": "assets/icon-contacts-utiles.png",
+      "enabled": false
+    },
+    {
+      "id": "verifications",
+      "label": "Vérifications",
+      "icon": "assets/icon-verifications.png",
+      "enabled": true
+    }
+  ]
+}
